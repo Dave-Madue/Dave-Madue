@@ -14,7 +14,7 @@ I enjoy transforming ideas into functional products using **JavaScript**, **Pyth
 I’ve interned at **Platinum Index Data Communications (ISP)** where I worked on network monitoring tools and Wi-Fi portal systems, and I’ve built web projects for real clients.  
 
 Currently, I’m focused on:  
-- Backend and API development using **Node.js**  
+- Backend and API development using **PHP** and **Node.js**  
 - Frontend apps with **React**  
 - Intelligent systems powered by **Python and AI**  
 
